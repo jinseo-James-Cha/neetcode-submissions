@@ -221,3 +221,4 @@
 * [car-pooling](https://github.com/jinseo-James-Cha/neetcode-submissions/tree/main/Data%20Structures%20%26%20Algorithms/car-pooling)
 * [ipo](https://github.com/jinseo-James-Cha/neetcode-submissions/tree/main/Data%20Structures%20%26%20Algorithms/ipo)
 * [island-perimeter](https://github.com/jinseo-James-Cha/neetcode-submissions/tree/main/Data%20Structures%20%26%20Algorithms/island-perimeter)
+* [verifying-an-alien-dictionary](https://github.com/jinseo-James-Cha/neetcode-submissions/tree/main/Data%20Structures%20%26%20Algorithms/verifying-an-alien-dictionary)
