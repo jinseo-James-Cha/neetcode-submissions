@@ -224,3 +224,4 @@
 * [verifying-an-alien-dictionary](https://github.com/jinseo-James-Cha/neetcode-submissions/tree/main/Data%20Structures%20%26%20Algorithms/verifying-an-alien-dictionary)
 * [find-the-town-judge](https://github.com/jinseo-James-Cha/neetcode-submissions/tree/main/Data%20Structures%20%26%20Algorithms/find-the-town-judge)
 * [open-the-lock](https://github.com/jinseo-James-Cha/neetcode-submissions/tree/main/Data%20Structures%20%26%20Algorithms/open-the-lock)
+* [course-schedule-iv](https://github.com/jinseo-James-Cha/neetcode-submissions/tree/main/Data%20Structures%20%26%20Algorithms/course-schedule-iv)
